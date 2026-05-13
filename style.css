@@ -1,0 +1,15 @@
+/* style the h2*/
+p{
+    color:rgb(2, 2, 32);
+    font-size: size 20px;;
+    text-decoration: underline;
+    text-align: center;  
+}
+
+/* style the register button*/
+
+ button{
+    color: red;
+    font-size: larger;
+
+}
